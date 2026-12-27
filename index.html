@@ -40,7 +40,6 @@
             color: #e5e7eb;
             overflow-x: hidden;
         }
-        /* Subtle animated crimson glow blobs */
         .glow-blob {
             position: absolute;
             border-radius: 9999px;
@@ -49,7 +48,6 @@
             pointer-events: none;
             z-index: 0;
         }
-        /* Scroll reveal animation classes */
         .reveal {
             opacity: 0;
             transform: translateY(28px);
@@ -59,7 +57,6 @@
             opacity: 1;
             transform: translateY(0);
         }
-        /* Custom subtle scrollbar */
         ::-webkit-scrollbar {
             width: 8px;
         }
@@ -73,7 +70,6 @@
         ::-webkit-scrollbar-thumb:hover {
             background: #dc2626;
         }
-        /* Glass card effect */
         .glass-card {
             background: rgba(18, 18, 22, 0.72);
             backdrop-filter: blur(12px);
@@ -91,7 +87,6 @@
         <div class="glow-blob w-[500px] h-[500px] bg-crimson-600 -top-40 -left-32"></div>
         <div class="glow-blob w-[450px] h-[450px] bg-crimson-800 top-[35%] -right-40 opacity-15"></div>
         <div class="glow-blob w-[400px] h-[400px] bg-crimson-600 bottom-10 left-[15%] opacity-10"></div>
-        <!-- Subtle SVG curvy line accents -->
         <svg class="absolute top-0 right-0 w-full h-full opacity-[0.06]" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M-100 650C250 500 500 850 900 520C1200 270 1350 400 1550 180" stroke="url(#grad1)" stroke-width="2"/>
             <path d="M-50 450C350 300 600 680 1020 350C1280 145 1400 260 1600 80" stroke="url(#grad1)" stroke-width="1.5"/>
@@ -109,7 +104,6 @@
     <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-obsidian/70 backdrop-blur-md border-b border-white/5">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16 md:h-20">
-                <!-- Logo / Brand -->
                 <a href="#beranda" class="font-heading font-extrabold text-xl tracking-tight text-white flex items-center gap-2 group">
                     <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-crimson-600 to-crimson-800 flex items-center justify-center text-sm shadow-lg shadow-crimson-600/20 group-hover:scale-105 transition-transform">
                         R
@@ -117,7 +111,6 @@
                     <span>Rizky<span class="text-crimson-500">.</span></span>
                 </a>
 
-                <!-- Desktop Navigation -->
                 <nav class="hidden md:flex items-center gap-1 lg:gap-2">
                     <a href="#beranda" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-colors">Beranda</a>
                     <a href="#tentang" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-colors">Tentang Saya</a>
@@ -127,7 +120,6 @@
                     <a href="#kontak" class="ml-2 px-4 py-2 rounded-lg text-sm font-semibold text-white bg-crimson-600 hover:bg-crimson-500 shadow-lg shadow-crimson-600/25 transition-all">Kontak</a>
                 </nav>
 
-                <!-- Mobile Menu Button -->
                 <button id="mobile-menu-btn" aria-label="Buka Menu" class="md:hidden p-2 rounded-lg text-gray-300 hover:text-white hover:bg-white/10 transition-colors">
                     <i data-lucide="menu" id="menu-icon" class="w-6 h-6"></i>
                     <i data-lucide="x" id="close-icon" class="w-6 h-6 hidden"></i>
@@ -135,7 +127,6 @@
             </div>
         </div>
 
-        <!-- Mobile Dropdown Menu -->
         <div id="mobile-menu" class="hidden md:hidden bg-surface/95 backdrop-blur-xl border-b border-white/10 px-4 pt-2 pb-4 space-y-1">
             <a href="#beranda" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-gray-300 hover:text-white hover:bg-white/5">Beranda</a>
             <a href="#tentang" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-gray-300 hover:text-white hover:bg-white/5">Tentang Saya</a>
@@ -147,78 +138,52 @@
     </header>
 
     <main class="relative z-10">
-        <!-- 1. HERO SECTION -->
+        <!-- 1. HERO SECTION (Profile Image on Left, Text-Left Title & Description on Right) -->
         <section id="beranda" class="min-h-screen flex items-center pt-24 pb-16 px-4 sm:px-6 lg:px-8">
-            <div class="max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                <!-- Hero Text -->
-                <div class="lg:col-span-7 space-y-6 text-center lg:text-left reveal active">
+            <div class="max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Left Column: Profile Picture -->
+                <div class="lg:col-span-4 flex justify-start reveal active">
+                    <div class="relative w-56 sm:w-64 lg:w-full max-w-xs">
+                        <div class="absolute -inset-1 bg-gradient-to-tr from-crimson-600 via-crimson-800/40 to-transparent rounded-3xl blur-xl opacity-50"></div>
+                        <div class="relative glass-card rounded-3xl p-2 overflow-hidden">
+                            <img 
+                                src="profile.jpg" 
+                                alt="Foto Profil Rizky Ahmad Romadhon" 
+                                class="w-full aspect-[3/4] object-cover object-top rounded-2xl border border-white/10 shadow-2xl"
+                            >
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Title Name & Description (text-left) -->
+                <div class="lg:col-span-8 space-y-6 text-left reveal active">
                     <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-crimson-600/10 border border-crimson-500/25 text-crimson-400 text-xs sm:text-sm font-medium">
                         <span class="w-2 h-2 rounded-full bg-crimson-500 animate-pulse"></span>
                         Tersedia untuk Peluang Kerja & Kolaborasi IT
                     </div>
 
-                    <div class="space-y-2">
-                        <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                    <div class="space-y-2 text-left">
+                        <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight text-left">
                             Rizky Ahmad <span class="text-transparent bg-clip-text bg-gradient-to-r from-crimson-500 to-rose-400">Romadhon</span>
                         </h1>
-                        <p class="font-heading text-lg sm:text-xl lg:text-2xl font-semibold text-gray-300">
+                        <p class="font-heading text-lg sm:text-xl lg:text-2xl font-semibold text-gray-300 text-left">
                             Spesialis Jaringan Komputer & IT Enthusiast
                         </p>
                     </div>
 
-                    <p class="text-gray-400 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                    <p class="text-gray-400 text-base sm:text-lg leading-relaxed max-w-2xl text-left">
                         Lulusan Teknik Komputer dan Jaringan (TKJ) dari SMK Al-Hidayah Lestari yang berpengalaman dalam konfigurasi jaringan MikroTik, pemeliharaan perangkat keras jaringan, serta memiliki antusiasme tinggi di bidang teknologi informasi dan pengembangan perangkat lunak.
                     </p>
 
-                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
-                        <a href="#kontak" class="w-full sm:w-auto px-7 py-3.5 rounded-xl font-semibold text-white bg-gradient-to-r from-crimson-600 to-crimson-800 hover:from-crimson-500 hover:to-crimson-600 shadow-lg shadow-crimson-600/25 hover:shadow-crimson-600/40 transition-all flex items-center justify-center gap-2">
+                    <div class="flex flex-wrap items-center justify-start gap-4 pt-2">
+                        <a href="#kontak" class="px-7 py-3.5 rounded-xl font-semibold text-white bg-gradient-to-r from-crimson-600 to-crimson-800 hover:from-crimson-500 hover:to-crimson-600 shadow-lg shadow-crimson-600/25 hover:shadow-crimson-600/40 transition-all flex items-center justify-center gap-2">
                             <i data-lucide="send" class="w-4 h-4"></i>
                             Hubungi Saya
                         </a>
-                        <a href="#pengalaman" class="w-full sm:w-auto px-7 py-3.5 rounded-xl font-semibold text-gray-200 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-crimson-500/40 transition-all flex items-center justify-center gap-2">
+                        <a href="#pengalaman" class="px-7 py-3.5 rounded-xl font-semibold text-gray-200 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-crimson-500/40 transition-all flex items-center justify-center gap-2">
                             <i data-lucide="briefcase" class="w-4 h-4"></i>
                             Lihat Pengalaman
                         </a>
-                    </div>
-                </div>
-
-                <!-- Hero Visual / Stylized Profile Card -->
-                <div class="lg:col-span-5 flex justify-center reveal active">
-                    <div class="relative w-full max-w-sm">
-                        <div class="absolute -inset-1 bg-gradient-to-tr from-crimson-600 via-crimson-800/40 to-transparent rounded-3xl blur-xl opacity-50"></div>
-                        <div class="relative glass-card rounded-3xl p-6 sm:p-8 space-y-6">
-                            <!-- Monogram / Avatar visual -->
-                            <div class="flex items-center gap-4">
-                                <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-crimson-600 to-crimson-900 flex items-center justify-center shadow-inner border border-white/10">
-                                    <i data-lucide="network" class="w-8 h-8 text-white"></i>
-                                </div>
-                                <div>
-                                    <p class="text-xs uppercase tracking-widest text-crimson-400 font-semibold">Profil Singkat</p>
-                                    <h3 class="font-heading text-lg font-bold text-white">Teknik Komputer & Jaringan</h3>
-                                </div>
-                            </div>
-                            <!-- Quick highlights -->
-                            <div class="grid grid-cols-2 gap-3">
-                                <div class="p-3.5 rounded-xl bg-white/[0.03] border border-white/5">
-                                    <p class="font-heading text-xl font-bold text-white">2x</p>
-                                    <p class="text-xs text-gray-400 mt-0.5">Pengalaman PKL</p>
-                                </div>
-                                <div class="p-3.5 rounded-xl bg-white/[0.03] border border-white/5">
-                                    <p class="font-heading text-xl font-bold text-crimson-400">MikroTik</p>
-                                    <p class="text-xs text-gray-400 mt-0.5">Konfigurasi Dasar</p>
-                                </div>
-                            </div>
-                            <div class="space-y-3 pt-2 border-t border-white/10">
-                                <div class="flex items-center gap-3 text-sm text-gray-300">
-                                    <i data-lucide="map-pin" class="w-4 h-4 text-crimson-500 shrink-0"></i>
-                                    <span>Jakarta Selatan, Indonesia</span>
-                                </div>
-                                <div class="flex items-center gap-3 text-sm text-gray-300">
-                                    <i data-lucide="graduation-cap" class="w-4 h-4 text-crimson-500 shrink-0"></i>
-                                    <span>SMK Al-Hidayah Lestari (TKJ)</span>
-                                </div>
-                            </div>
-                        </div>
                     </div>
                 </div>
             </div>
@@ -227,19 +192,18 @@
         <!-- 2. TENTANG SAYA -->
         <section id="tentang" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-white/5">
             <div class="max-w-6xl mx-auto">
-                <div class="reveal text-center lg:text-left mb-12">
+                <div class="reveal text-left mb-12">
                     <p class="text-crimson-500 font-semibold text-sm uppercase tracking-widest mb-2">Tentang Saya</p>
                     <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white">Ringkasan Profesional</h2>
                 </div>
 
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-                    <!-- Professional Summary -->
                     <div class="lg:col-span-7 glass-card rounded-2xl p-6 sm:p-8 space-y-5 reveal transition-all duration-300">
                         <p class="text-gray-300 leading-relaxed text-base sm:text-lg">
-                            Saya adalah lulusan <span class="text-white font-medium">Teknik Komputer dan Jaringan (TKJ)</span> dari SMK Al-Hidayah Lestari dengan fondasi yang kuat dalam infrastruktur jaringan komputer, konfigurasi perangkat keras, serta pemecahan masalah (*troubleshooting*) sistem TI.
+                            Saya adalah lulusan <span class="text-white font-medium">Teknik Komputer dan Jaringan (TKJ)</span> dari SMK Al-Hidayah Lestari dengan fondasi yang kuat dalam infrastruktur jaringan komputer, konfigurasi perangkat keras, serta pemecahan masalah (<em>troubleshooting</em>) sistem TI.
                         </p>
                         <p class="text-gray-400 leading-relaxed text-base">
-                            Melalui pengalaman Praktik Kerja Lapangan (PKL) di industri penyedia layanan jaringan dan institusi pendidikan, saya terbiasa bekerja secara teliti—mulai dari konfigurasi dasar router MikroTik, pengkabelan LAN (UTP), pemeliharaan *Router/Switch/Access Point*, hingga eksplorasi dasar mikrokontroler Arduino. Saya siap berkontribusi secara maksimal dalam peran IT Support maupun teknisi jaringan dengan semangat belajar yang tinggi.
+                            Melalui pengalaman Praktik Kerja Lapangan (PKL) di industri penyedia layanan jaringan dan institusi pendidikan, saya terbiasa bekerja secara teliti—mulai dari konfigurasi dasar router MikroTik, pengkabelan LAN (UTP), pemeliharaan <em>Router/Switch/Access Point</em>, hingga eksplorasi dasar mikrokontroler Arduino. Saya siap berkontribusi secara maksimal dalam peran IT Support maupun teknisi jaringan dengan semangat belajar yang tinggi.
                         </p>
                         <div class="flex flex-wrap gap-2 pt-2">
                             <span class="px-3 py-1 rounded-full text-xs font-medium bg-crimson-600/15 text-crimson-300 border border-crimson-500/20">MikroTik</span>
@@ -250,7 +214,6 @@
                         </div>
                     </div>
 
-                    <!-- Personal Details Card -->
                     <div class="lg:col-span-5 glass-card rounded-2xl p-6 sm:p-8 reveal transition-all duration-300">
                         <h3 class="font-heading text-lg font-bold text-white mb-5 flex items-center gap-2">
                             <i data-lucide="user-check" class="w-5 h-5 text-crimson-500"></i>
@@ -294,14 +257,12 @@
         <!-- 3. PENGALAMAN KERJA / PKL -->
         <section id="pengalaman" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-white/5">
             <div class="max-w-6xl mx-auto">
-                <div class="reveal text-center lg:text-left mb-12">
+                <div class="reveal text-left mb-12">
                     <p class="text-crimson-500 font-semibold text-sm uppercase tracking-widest mb-2">Rekam Jejak</p>
                     <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white">Pengalaman Praktik Kerja Lapangan</h2>
                 </div>
 
-                <!-- Timeline Container -->
                 <div class="relative border-l-2 border-crimson-800/50 ml-3 sm:ml-6 space-y-10 pl-6 sm:pl-10">
-                    <!-- Experience 1 -->
                     <div class="relative reveal">
                         <span class="absolute -left-[33px] sm:-left-[49px] top-1.5 w-4 h-4 rounded-full bg-crimson-600 ring-4 ring-obsidian"></span>
                         <div class="glass-card rounded-2xl p-6 sm:p-8 transition-all duration-300 hover:-translate-y-1">
@@ -332,7 +293,6 @@
                         </div>
                     </div>
 
-                    <!-- Experience 2 -->
                     <div class="relative reveal">
                         <span class="absolute -left-[33px] sm:-left-[49px] top-1.5 w-4 h-4 rounded-full bg-crimson-600 ring-4 ring-obsidian"></span>
                         <div class="glass-card rounded-2xl p-6 sm:p-8 transition-all duration-300 hover:-translate-y-1">
@@ -365,13 +325,12 @@
         <!-- 4. PENDIDIKAN -->
         <section id="pendidikan" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-white/5">
             <div class="max-w-6xl mx-auto">
-                <div class="reveal text-center lg:text-left mb-12">
+                <div class="reveal text-left mb-12">
                     <p class="text-crimson-500 font-semibold text-sm uppercase tracking-widest mb-2">Latar Belakang Akademik</p>
                     <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white">Pendidikan</h2>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <!-- SMK -->
                     <div class="glass-card rounded-2xl p-6 flex flex-col justify-between reveal transition-all duration-300 hover:-translate-y-1 border-crimson-500/25">
                         <div>
                             <div class="flex items-center justify-between mb-4">
@@ -388,7 +347,6 @@
                         </div>
                     </div>
 
-                    <!-- SMP -->
                     <div class="glass-card rounded-2xl p-6 flex flex-col justify-between reveal transition-all duration-300 hover:-translate-y-1">
                         <div>
                             <div class="flex items-center justify-between mb-4">
@@ -405,7 +363,6 @@
                         </div>
                     </div>
 
-                    <!-- SD -->
                     <div class="glass-card rounded-2xl p-6 flex flex-col justify-between reveal transition-all duration-300 hover:-translate-y-1">
                         <div>
                             <div class="flex items-center justify-between mb-4">
@@ -428,13 +385,12 @@
         <!-- 5. KEAHLIAN -->
         <section id="keahlian" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-white/5">
             <div class="max-w-6xl mx-auto">
-                <div class="reveal text-center lg:text-left mb-12">
+                <div class="reveal text-left mb-12">
                     <p class="text-crimson-500 font-semibold text-sm uppercase tracking-widest mb-2">Kompetensi Teknis</p>
                     <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white">Keahlian Utama</h2>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <!-- Skill 1 -->
                     <div class="glass-card rounded-2xl p-6 sm:p-7 reveal transition-all duration-300 hover:-translate-y-1">
                         <div class="flex items-center gap-4 mb-4">
                             <div class="w-12 h-12 rounded-xl bg-crimson-600/15 border border-crimson-500/20 flex items-center justify-center text-crimson-400 shrink-0">
@@ -456,7 +412,6 @@
                         </p>
                     </div>
 
-                    <!-- Skill 2 -->
                     <div class="glass-card rounded-2xl p-6 sm:p-7 reveal transition-all duration-300 hover:-translate-y-1">
                         <div class="flex items-center gap-4 mb-4">
                             <div class="w-12 h-12 rounded-xl bg-crimson-600/15 border border-crimson-500/20 flex items-center justify-center text-crimson-400 shrink-0">
@@ -478,7 +433,6 @@
                         </p>
                     </div>
 
-                    <!-- Skill 3 -->
                     <div class="glass-card rounded-2xl p-6 sm:p-7 reveal transition-all duration-300 hover:-translate-y-1">
                         <div class="flex items-center gap-4 mb-4">
                             <div class="w-12 h-12 rounded-xl bg-crimson-600/15 border border-crimson-500/20 flex items-center justify-center text-crimson-400 shrink-0">
@@ -500,7 +454,6 @@
                         </p>
                     </div>
 
-                    <!-- Skill 4 -->
                     <div class="glass-card rounded-2xl p-6 sm:p-7 reveal transition-all duration-300 hover:-translate-y-1">
                         <div class="flex items-center gap-4 mb-4">
                             <div class="w-12 h-12 rounded-xl bg-crimson-600/15 border border-crimson-500/20 flex items-center justify-center text-crimson-400 shrink-0">
@@ -537,7 +490,6 @@
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
-                    <!-- Email Card -->
                     <div class="glass-card rounded-2xl p-6 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1">
                         <div>
                             <div class="w-12 h-12 rounded-xl bg-crimson-600/15 flex items-center justify-center text-crimson-400 mb-4">
@@ -556,7 +508,6 @@
                         </div>
                     </div>
 
-                    <!-- Phone / WhatsApp Card -->
                     <div class="glass-card rounded-2xl p-6 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1">
                         <div>
                             <div class="w-12 h-12 rounded-xl bg-crimson-600/15 flex items-center justify-center text-crimson-400 mb-4">
@@ -575,7 +526,6 @@
                         </div>
                     </div>
 
-                    <!-- Location Card -->
                     <div class="glass-card rounded-2xl p-6 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1">
                         <div>
                             <div class="w-12 h-12 rounded-xl bg-crimson-600/15 flex items-center justify-center text-crimson-400 mb-4">
@@ -600,7 +550,7 @@
         </p>
     </footer>
 
-    <!-- Toast Notification for Copy Action -->
+    <!-- Toast Notification -->
     <div id="toast" class="fixed bottom-6 right-6 z-50 translate-y-20 opacity-0 pointer-events-none transition-all duration-300">
         <div class="flex items-center gap-3 px-4 py-3 rounded-xl bg-surface border border-crimson-500/40 shadow-2xl shadow-black/60 text-sm text-white">
             <i data-lucide="check-circle" class="w-4 h-4 text-crimson-500"></i>
@@ -609,10 +559,8 @@
     </div>
 
     <script>
-        // Initialize Lucide icons
         lucide.createIcons();
 
-        // Mobile Menu Toggle
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
         const menuIcon = document.getElementById('menu-icon');
@@ -631,7 +579,6 @@
             if (!mobileMenu.classList.contains('hidden')) toggleMobileMenu();
         }));
 
-        // Scroll Reveal Animation using IntersectionObserver
         const revealElements = document.querySelectorAll('.reveal');
         const revealObserver = new IntersectionObserver((entries, observer) => {
             entries.forEach(entry => {
@@ -644,7 +591,6 @@
 
         revealElements.forEach(el => revealObserver.observe(el));
 
-        // Copy to clipboard with fallback (iframe-safe)
         let toastTimeout;
         function copyToClipboard(text, label) {
             const tempInput = document.createElement('textarea');
@@ -675,3 +621,6 @@
     </script>
 </body>
 </html>
+```[cite: 2]
+
+If you want to keep the original image filename (`Gemini_Generated_Image_f133d449d919a987.jpeg`) instead of renaming it, just change `src="profile.jpg"` to `src="Gemini_Generated_Image_f133d449d919a987.jpeg"`[cite: 1]. Note that GitHub filenames are case-sensitive, so the name in `src=""` must match the uploaded file's exact spelling and extension.
