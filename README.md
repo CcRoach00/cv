@@ -17,4 +17,19 @@
    - Troubleshooting and Maintaining healthy Network Infrastructure through its network hardware, connection, etc.
 
 ## Experiences
-- 
+1. [STMIK - Field Work Practice](https://jak-stik.ac.id/)
+   - Practice in programming of machine called Arduino
+   - Contribution in the making and trial of Presentation
+   - Constructing proper teamwork and problem solving within groups
+
+2. [PT. Varnion Technology Semesta](https://www.varnion.net.id/id/)
+   - Practice in Mikrotik; preparing connection and optimizing data transfer
+   - Troubleshooting, seeking any source of potential problems from Network Infrastructure
+   - Calculating the needs of Network Infrastructure plan's requierment
+   - Fixing cables problems, or data transfer troubleshoot physically
+   - Implementing cables, connections in marked location or area
+
+## Contact me:
+<div align="center">
+  <img src="[images/logo.png](https://static.vecteezy.com/system/resources/thumbnails/014/441/078/small_2x/phone-call-icon-design-in-blue-circle-png.png)" alt="Contact" width="300">
+</div>
