@@ -30,5 +30,5 @@
    - Implementing cables, connections in marked location or area
 
 ## 📞 Contact me:
-[<img align="left" img src="[images/logo.png](https://ssl.gstatic.com/ui/v1/icons/mail/rfr/logo_gmail_lockup_default_1x_r7.png)" alt="Gmail" width="300">](mailto:rizkiahmadramadhan6@gmail.com)
+[<img align="left" img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Gmail_Icon_%282013-2020%29.svg/3840px-Gmail_Icon_%282013-2020%29.svg.png?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=thumbnail" alt="Gmail" width="300">](mailto:rizkiahmadramadhan6@gmail.com)
 
